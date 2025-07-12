@@ -4,8 +4,6 @@ We have moved the patch documentation here because it was getting a bit too larg
 
 # 1. Patch Documentation:
 
-can now be found [in the wiki]()
-
 All of these have been tested on USA versions of either rom. If you use a different rom, make sure to make a safety copy before attempting to patch.
 
 ## 1.1 EV+IV Checker (HG/SS/PLAT)
