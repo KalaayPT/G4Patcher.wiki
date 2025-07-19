@@ -95,5 +95,9 @@ A certain variable (16422 by default) dictates if Pokémon can gain EXP. If the 
 Keeps the party menu open after using a Rare Candy, allowing you to use multiple Rare Candies in a row without having to select the item from the bag again.
 For technical reasons, we have to return to the bag after a Pokémon evolves.
 
+## 1.10 Edge Pokemon XP Command
+
+Replaces an unused script command (229 in HGSS, 462 in PLAT) to set all of the party pokemon's XP to be 1 away from the next level.
+
 (more to come)
 
