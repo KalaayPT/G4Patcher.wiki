@@ -33,7 +33,7 @@ Script 73:
 Jump Function#16
 ```
 
-In particular, all the functions with the lines `FreeDoor 90` or `WaitDoor 90` will freeze your game trying to do an animation on a tile that isn't present. All jumps to similar functions (15,121,122 in vanilla HG/SS) can be replaced with conditional jumps, like here:
+In particular, all the functions with the lines `FreeDoor 90` or `WaitDoor 90` will freeze your game trying to do an animation on a tile that isn't present. All calls to similar functions (15,121,122 in vanilla HG/SS) can be replaced with conditional jumps, like here:
 ```rust
 Function 97:
 	CloseMessage 
