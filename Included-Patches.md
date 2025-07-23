@@ -16,11 +16,47 @@ ATTENTION: this patch requires you to have an uncompressed overlay (0001 for HG/
 
 When applied, a given button (default: Start) will execute a script when pressed in the overworld. This is usually used to implement a portable PC, but can be used with other scripts as well.
 
-In HG/SS, the script is set to CommonScript 2072 (Script 73 in Script file 3), in Platinum it is set to CommonScript 2058 (Script 59 in Script file 211).
-
-Neither of these scripts exist in the base game, so you will have to create them yourself. This is intentional, so that you can write a PC script that suppresses animations when called through the button.
-
 You can change the button and the script in the patch before applying.
+
+In HG/SS, the script is set to CommonScript 2072 (Script 73 in Script file 3), in Platinum it is set to CommonScript 2058 (Script 59 in Script file 211). 
+
+Neither of these scripts exist in the base game, so you will have to create them yourself. This is intentional, so that you can write a PC script that suppresses animations when called through the button. Example for HG:
+```rust
+Script 73:
+	MecScript 
+	LockAll 
+	SetVar 0x8004 255 // this will be the variable you have to check to conditionally suppress animations
+	PlayFanfare 1547
+	TextPlayerName 0
+	Message 33
+	OpenTouchScreen 
+Jump Function#16
+```
+
+In particular, all the functions with the lines `FreeDoor 90` or `WaitDoor 90` will freeze your game trying to do an animation on a tile that isn't present. All jumps to similar functions (15,121,122 in vanilla HG/SS) can be replaced with conditional jumps, like here:
+```rust
+Function 97:
+	CloseMessage 
+	PlayFanfare 1549 
+        // add a CompareVarValue 0x8004 255 here
+	Call Function#122 // change this to a CallIf LESS
+	CloseTouchScreen 
+	ReleaseAll 
+End
+```
+For function 121, keep in mind that it contains a fade in and is also called quite often, so its easier to instead make a new function and call that from inside 121 conditionally:
+```rust
+Function 121:
+	FadeScreen 6 1 0 0
+	WaitFadeScreen 
+        CompareVarValue 0x8004 255
+	CallIf LESS Function#158
+Return 
+
+Function 158:
+	FreeDoor 90
+Return 
+```
 
 ## 1.3 Dynamic Encounters and Weather (HG/SS/PLAT)
 
