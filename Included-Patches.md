@@ -6,6 +6,8 @@ We have moved the patch documentation here because it was getting a bit too larg
 
 All of these have been tested on USA versions of either rom. If you use a different rom, make sure to make a safety copy before attempting to patch.
 
+All credits for research or tutorial writeups are in the respective assembly files.
+
 ## 1.1 EV+IV Checker (HG/SS/PLAT)
 
 When applied, pressing R in the summary screen will cycle through IVs, EVs and base stats.
@@ -134,6 +136,38 @@ For technical reasons, we have to return to the bag after a Pokémon evolves.
 ## 1.10 Edge Pokemon XP Command
 
 Replaces an unused script command (229 in HGSS, 462 in PLAT) to set all of the party pokemon's XP to be 1 away from the next level.
+
+## 1.11 Forgettable HMs
+
+ATTENTION: this patch requires you to have an uncompressed overlay (0008 for HG/SS, 0013 for Plat)!
+
+Allows you to overwrite HMs at any point. Make sure to not let players softlock themselves where applicable.
+
+## 1.12 Infinite TMs
+
+ATTENTION: this patch requires you to have an uncompressed overlay (0084 for HG/SS, 0015 for Plat)!
+
+Removes item counts for TMs and makes them infinite.
+
+## 1.13 Instant Party Healing
+
+Removes the health bar animation when using healing items in the party menu.
+
+## 1.14 Dry Skin AI Fix
+
+ATTENTION: this patch requires you to have an uncompressed overlay (0015)!
+
+Fixes an AI bug in Platinum, where the AI would not see water-type immunity from the Dry Skin ability, making many mons spam water moves into Dry Skin mons.
+
+## 1.15 Instant PokeRadar Recharge
+
+self explanatory. 
+
+## 1.16 Vs. Seeker QoL
+
+ATTENTION: this patch requires you to have an uncompressed overlay (0005)!
+
+Makes the charging instant and makes the chance to find trainers 100%.
 
 (more to come)
 
