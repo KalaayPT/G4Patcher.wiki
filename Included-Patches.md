@@ -8,17 +8,23 @@ All of these have been tested on USA versions of either rom. If you use a differ
 
 All credits for research or tutorial writeups are in the respective assembly files.
 
-## 1.1 EV+IV Checker (HG/SS/PLAT)
+## 1.1 EV+IV Checker (HG/SS/PLAT) 
+
+*by Kalaay*
 
 When applied, pressing R in the summary screen will cycle through IVs, EVs and base stats.
 
-## 1.2 Unlock FPS Setting
+## 1.2 Unlock FPS Setting (PLAT)
+
+*reverse engineered by Kalaay, original implementation my Mikelan98/AdAstra*
 
 Replaces the "Button Mode" setting with a setting to unlock your fps never/only in battle/always. Reverse engineered from Mikelan98/AdAstra's implementation for Following Platinum. Please credit them when you use this in your hack. 
 
 Requires you to change entries 7, 19, 20 and 21 in text archive 220 to "UNLOCK FPS", "OFF", "BATTLE" and "ALWAYS"
 
 ## 1.3 ButtonScript (HG/SS/PLAT)
+
+*by Kalaay*
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0001 for HG/SS, 0005 for Plat)!
 
@@ -68,6 +74,8 @@ Return
 
 ## 1.4 Dynamic Encounters and Weather (HG/SS/PLAT)
 
+*by Yako*
+
 This patch overwrites an unused scripting command allowing for dynamic encounters and weather.
 
 - In **Platinum** the overwritten command is `DummySetWeather` (command `CMD_0x09C`).
@@ -84,6 +92,8 @@ This patch overwrites an unused scripting command allowing for dynamic encounter
 Important: In HG/SS you will need to edit the patch file to set the encounter bank.
 
 ## 1.5 Apply a Status Condition to a Pokemon in the Party from the Overworld (HG/SS/PLAT)
+
+*by Yako*
 
 This patch repurposes an unused scripting command to allow setting status conditions on Pokémon in the party from the overworld.
 
@@ -117,59 +127,83 @@ The command will:
 
 ## 1.6 Preventing the player from using items in trainer battles (PLAT)
 
+*by Yako*
+
 This patch will prevent the player from using any items from the bag in a trainer battle.
 The message shown will be the same as when you try to use items in a link battle.
 
 ## 1.7 AI Item use fix (PLAT)
+
+*by Yako*
 
 Have you ever noticed that the AI uses items in battle in a weird way? This is actually because the AI routine that is supposed to determine what item a trainer should use is bugged.
 Under certain (common) conditions, the AI will use up all of its items at once. This patch fixes that bug.
 
 ## 1.8 Force wild encounters to be shiny (PLAT)
 
+*by Yako*
+
 When a certain flag is set (Flag 2570 by default), this patch will force all wild encounters to be shiny, regardless of the player's ID or SID.
 You can change the flag in the patch file before applying.
 
 ## 1.9 Level Caps (PLAT)
 
+*by Memory5ty7*
+
 A certain variable (16422 by default) dictates if Pokémon can gain EXP. If the Pokémon's level is higher than the cap it won't gain any EXP anymore. (The Daycare is an exception to this)
 
 ## 1.10 Rare Candy Chaining (HG/SS/PLAT)
 
+*by Yako, Kalaay, Mixone*
+
 Keeps the party menu open after using a Rare Candy, allowing you to use multiple Rare Candies in a row without having to select the item from the bag again.
 For technical reasons, we have to return to the bag after a Pokémon evolves.
 
-## 1.11 Edge Pokemon XP Command
+## 1.11 Edge Pokemon XP Command (HG/SS/PLAT)
+
+*by Kalaay*
 
 Replaces an unused script command (229 in HGSS, 462 in PLAT) to set all of the party pokemon's XP to be 1 away from the next level.
 
-## 1.12 Forgettable HMs
+## 1.12 Forgettable HMs (HG/SS/PLAT)
+
+*research by AdAstra*
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0008 for HG/SS, 0013 for Plat)!
 
 Allows you to overwrite HMs at any point. Make sure to not let players softlock themselves where applicable.
 
-## 1.13 Infinite TMs
+## 1.13 Infinite TMs (HG/SS/PLAT)
+
+*HexEdit by Drayano, research by Mikelan98, NextWorld, BagBoy*
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0084 for HG/SS, 0015 for Plat)!
 
 Removes item counts for TMs and makes them infinite.
 
-## 1.14 Instant Party Healing
+## 1.14 Instant Party Healing (HG/SS/PLAT)
+
+*research by Yako*
 
 Removes the health bar animation when using healing items in the party menu.
 
-## 1.15 Dry Skin AI Fix
+## 1.15 Dry Skin AI Fix (PLAT)
+
+*research by Memory5ty7*
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0015)!
 
 Fixes an AI bug in Platinum, where the AI would not see water-type immunity from the Dry Skin ability, making many mons spam water moves into Dry Skin mons.
 
-## 1.16 Instant PokeRadar Recharge
+## 1.16 Instant PokeRadar Recharge (PLAT)
+
+*research by BagBoy and Mikelan98*
 
 self explanatory. 
 
-## 1.17 Vs. Seeker QoL
+## 1.17 Vs. Seeker QoL (PLAT)
+
+*research by BagBoy*
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0005)!
 
