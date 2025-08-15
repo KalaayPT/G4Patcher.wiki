@@ -28,7 +28,7 @@ Requires you to change entries 7, 19, 20 and 21 in text archive 220 to "UNLOCK F
 
 ATTENTION: this patch requires you to have an uncompressed overlay (0015)!
 
-Repoints the `sItemFieldUseFuncs` table and adds a CI implementation for the following Items: Toggleable Repels, Portable PC, MedKit. Guide on how the code works and what you have to do to make use of it can be found [here]()
+Repoints the `sItemFieldUseFuncs` table and adds a CI implementation for the following Items: Toggleable Repels, Portable PC, MedKit. Guide on how the code works and what you have to do to make use of it can be found [here](https://gist.github.com/KalaayPT/5e9d2309f690c810076a8e98e7368d02)
 
 ## 1.4 ButtonScript (HG/SS/PLAT)
 
