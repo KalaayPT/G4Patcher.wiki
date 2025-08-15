@@ -219,5 +219,11 @@ ATTENTION: this patch requires you to have an uncompressed overlay (0005)!
 
 Makes the charging instant and makes the chance to find trainers 100%.
 
+## 1.19 Toggle Repel (HGSS)
+
+*by Kalaay*
+
+Adds the ability to toggle repels by changing a Flag (default: 0x416F), while keeping normal repels intact when the toggle repel is not in use
+
 (more to come)
 
