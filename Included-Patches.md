@@ -22,7 +22,7 @@ Replaces the "Button Mode" setting with a setting to unlock your fps never/only 
 
 Requires you to change entries 7, 19, 20 and 21 in text archive 220 to "UNLOCK FPS", "OFF", "BATTLE" and "ALWAYS"
 
-## 1.3 QoL Items
+## 1.3 QoL Items (HGSS)
 
 *by Kalaay*
 
