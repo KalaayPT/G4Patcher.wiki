@@ -225,5 +225,19 @@ Makes the charging instant and makes the chance to find trainers 100%.
 
 Adds the ability to toggle repels by changing a Flag (default: 0x416F), while keeping normal repels intact when the toggle repel is not in use
 
+# 1.20 Fly Always
+
+*by Kalaay*
+
+If player is legally able to use fly (has HM02, has cobble badge, is on a map where fly is allowed), all Pokémon have fly in their context menu and fly can be freely used. 
+
+If the selected Pokémon knows fly, everything works like normal.
+
+If the selected Pokémon doesnt know fly, shows Staravia sprite+cry instead.
+
+# 1.21 Remove Surf and Waterfall checks
+
+part of the "you dont need to teach HMs" setup, removes hardcoded checks to be able to use waterfall/surf without having the moves taught. needs to be used in conjunction with the related script and text edits ("player used x!").
+
 (more to come)
 
